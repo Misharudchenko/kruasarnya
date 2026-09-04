@@ -74,7 +74,7 @@ const categories = [
 
 <script>
   import { addToCart } from './CartStore.js';
-  const modal = document.getElementById('ingredients-modal') as HTMLDialogElement;
+  const modal = document.getElementById('ingredients-modal');
   const title = document.getElementById('modal-title');
   const content = document.getElementById('modal-content');
   const closeBtn = document.getElementById('modal-close');
@@ -90,7 +90,22 @@ const categories = [
 
   closeBtn.addEventListener('click', () => modal.close());
 
+  // === ЛОГІКА КНОПКИ "У КОШИК" (З ЗЕЛЕНИМ КОЛЬОРОМ) ===
   document.querySelectorAll('.js-add-to-cart').forEach(button => {
-    button.addEventListener('click', () => addToCart(button.getAttribute('data-name')));
+    button.addEventListener('click', (e) => {
+      const btn = e.currentTarget;
+      
+      addToCart(btn.getAttribute('data-name'));
+      
+      btn.innerText = 'В кошику ✓';
+      btn.classList.remove('bg-[#8B5E34]', 'hover:bg-[#6B4A2A]', 'shadow-[#8B5E34]/20');
+      btn.classList.add('bg-[#4CAF50]', 'hover:bg-[#45a049]', 'shadow-[#4CAF50]/20');
+      
+      setTimeout(() => {
+        btn.innerText = 'У кошик';
+        btn.classList.remove('bg-[#4CAF50]', 'hover:bg-[#45a049]', 'shadow-[#4CAF50]/20');
+        btn.classList.add('bg-[#8B5E34]', 'hover:bg-[#6B4A2A]', 'shadow-[#8B5E34]/20');
+      }, 1500);
+    });
   });
 </script>
