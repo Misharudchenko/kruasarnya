@@ -1,0 +1,15 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Політика конфіденційності">
+  <main class="py-24 px-6 max-w-3xl mx-auto">
+    <h1 class="text-4xl font-bold text-[#5C4332] mb-8">Політика конфіденційності</h1>
+    <div class="prose text-[#8A7360]">
+      <p class="mb-4">Ми поважаємо вашу приватність і зобов'язуємося захищати ваші персональні дані.</p>
+      <p>Ця політика пояснює, як ми обробляємо інформацію, отриману під час оформлення замовлень у нашій пекарні.</p>
+      {/* Тут ви зможете додати повний текст вашої політики */}
+    </div>
+    <a href="/" class="mt-8 inline-block text-[#8B5E34] hover:underline">← Повернутися на головну</a>
+  </main>
+</Layout>

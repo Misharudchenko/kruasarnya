@@ -1,0 +1,96 @@
+---
+const categories = [
+  {
+    title: "Круасани та солодка випічка",
+    items: [
+      { name: "Класичний круасан", price: "70.00", desc: "Круасан на вершковому маслі 82% жирності.", ingredients: "Борошно пшеничне вищого гатунку, борошно пшеничне сильне типу Манітоба, вода, масло солодковершкове 82%, цукор, дріжджі хлібопекарські свіжі, сіль. Вага виробу 83г.", image: "/classic.jpg" },
+      { name: "Круасан із заварним кремом", price: "85.00", desc: "Ніжний круасан, щедро наповнений класичним ванільним заварним кремом.", ingredients: "Класичний круасан на вершковому маслі з додаванням заварного крему (молоко, яйця, цукор, вершкове масло 82%, ванільний цукор), малина заморожена, цукрова пудра.", image: "/cream.jpg" },
+      { name: "Крафін з чіз-кремом", price: "90.00", desc: "Вишукане поєднання шаруватого тіста та ніжного сирного крему.", ingredients: "Тісто нашого круасану на вершковому маслі у формі крафінів, з додаванням чіз-крему (м'який крем-сир, цукрова пудра, вершкове масло 82%, ванільний цукор, сік лимона, трохи харчового барвнику), малина заморожена, цукрова пудра. Вага виробу 90г.", image: "/craffin.jpg" },
+      { name: "Мигдалевий круасан", price: "125.00", desc: "Хіт пекарні! Запечений із мигдалевим франжипаном та мигдалевими пелюстками.", ingredients: "Готується на базі класичного круасану власного виробництва. Додається цукровий сироп та крем Франжипан, який складається з вершкового масла 82%, курячих яєць, цукру та свіжеподрібненого смаженого мигдалю, і трішечки лікеру Амаретто. Прикрашається мигдалевими слайсами. Все це випікається вдруге. По готовності присипаємо цукровою пудрою. Вага виробу 170г.", image: "/almond.jpg" }
+    ]
+  },
+  {
+    title: "Свіжий хліб",
+    items: [
+      { name: "Батон", price: "60.00", desc: "М'який, пухнастий та рум'яний класичний батон.", ingredients: "Тісто проходить довгий час холодну ферментацію, що надає виробу насиченого смаку та аромату. Склад: борошно пшеничне вищого сорту, вода, цукор, масло солодковершкове 82%, олія соняшникова рафінована, сіль, дріжджі хлібопекарські свіжі. Вага 440г.", image: "/baton.jpg" },
+      { name: "Житньо-пшеничний хліб", price: "75.00", desc: "Традиційний хліб, ідеальний до будь-якого столу.", ingredients: "Склад: борошно житнє обдирне, вода, борошно пшеничне вищого сорту, борошно пшеничне цільнозернове, сіль, солод житній ферментований, олія соняшникова нерафінована. Вага 510г.", image: "/bread1.jpg" },
+      { name: "Гречаний хліб", price: "75.00", desc: "Корисний хліб із насиченим смаком.", ingredients: "Пшеничний хліб з додаванням гречаного борошна Склад: борошно пшеничне вищого сорту, вода, борошно гречане, борошно пшеничне цільнозернове, сіль. Вага 510г.", image: "/bread2.jpg" },
+      { name: "Лляний хліб", price: "75.00", desc: "Збагачений насінням льону.", ingredients: "Склад: борошно пшеничне вищого сорту, вода, борошно лляне, борошно пшеничне цільнозернове, олія лляна, насіння льону, сіль. Вага 520г.", image: "/bread3.jpg" },
+      { name: "Цільнозерновий хліб", price: "75.00", desc: "Багатий на клітковину.", ingredients: "Склад: борошно пшеничне цільнозернове, вода, борошно пшеничне вищого сорту, сіль. Вага 500г.", image: "/bread4.jpg" },
+      { name: "Особливий хліб", price: "80.00", desc: "Рецепт цього хліба розроблявся для особливої та важливої для нас людини).", ingredients: "Склад: борошно пшеничне вищого сорту, вода, борошно пшеничне цільнозернове, насіння льону, борошно органічне зі спельти, сіль. Вага 540г.", image: "/bread5.jpg" },
+      { name: "Хліб «Зернятко»", price: "80.00", desc: "Хліб із щедрою сумішшю корисного насіння.", ingredients: "Склад: борошно пшеничне вищого сорту, вода, борошно пшеничне цільнозернове, насіння льону, насіння соняшнику , насіння гарбуза, сіль. Вага 540г.", image: "/bread6.jpg" },
+      { name: "Французький хліб", price: "85.00", desc: "Класичний хліб із хрусткою скоринкою.", ingredients: "Пшеничний хліб на заквасці з додаванням цукру та вершкового масла Склад: борошно пшеничне вищого гатунку, вода, масло солодковершкове 82%, борошно пшеничне цільнозернове, сіль, цукор. Вага 530г.", image: "/bread7.jpg" },
+      { name: "Цибулевий хліб", price: "85.00", desc: "Ароматний хліб із додаванням смаженої цибульки.", ingredients: "Склад: борошно пшеничне вищого сорту, вода, борошно гречане, борошно пшеничнецільнозернове, цибуля ріпчаста смажена сушена, сІль. Вага 530г.", image: "/bread8.jpg" }
+    ]
+  }
+];
+---
+
+<section id="menu" class="py-20 px-6 max-w-6xl mx-auto">
+  {categories.map((category) => (
+    <div class="mb-20 last:mb-0">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-[#5C4332] relative inline-block">
+          {category.title}
+          <div class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-[#8B5E34] rounded-full opacity-50"></div>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {category.items.map((item) => (
+          <div class="bg-white rounded-3xl p-6 shadow-sm border border-[#EBE3D5] hover:shadow-md hover:border-[#D4C3A3] transition-all duration-300 flex flex-col group">
+            <div class="w-full h-48 bg-[#F5EFE6] rounded-2xl mb-4 overflow-hidden flex items-center justify-center">
+              <img src={item.image} alt={item.name} class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <span class="text-[#BCA38F] text-sm font-medium hidden">Фото очікується</span>
+            </div>
+            <h3 class="text-xl font-bold text-[#5C4332] mb-1">{item.name}</h3>
+            <button class="text-left text-[#8B5E34] text-sm underline decoration-dotted mb-3 hover:text-[#6B4A2A] transition-colors w-max js-open-ingredients" data-name={item.name} data-ingredients={item.ingredients}>Склад виробу</button>
+            <p class="text-[#8A7360] text-sm mb-6 leading-relaxed flex-grow">{item.desc}</p>
+            <div class="flex items-center justify-between mt-auto pt-4 border-t border-[#F5EFE6]">
+              <span class="text-2xl font-black text-[#5C4332]">{parseInt(item.price)} ₴</span>
+              <button class="bg-[#8B5E34] hover:bg-[#6B4A2A] text-white px-5 py-2.5 rounded-xl font-medium transition-colors shadow-lg shadow-[#8B5E34]/20 active:scale-95 js-add-to-cart" data-name={item.name}>У кошик</button>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  ))}
+</section>
+
+<dialog id="ingredients-modal" class="rounded-3xl p-0 backdrop:bg-black/50 shadow-2xl border border-[#EBE3D5] w-[90%] max-w-md m-auto backdrop-blur-sm">
+  <div class="p-6 md:p-8 bg-[#FAF7F2]">
+    <div class="flex justify-between items-start mb-4">
+      <h3 id="modal-title" class="text-2xl font-bold text-[#5C4332]">Назва</h3>
+      <button id="modal-close" class="text-[#8A7360] hover:text-[#5C4332] p-2 bg-white rounded-full shadow-sm">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+      </button>
+    </div>
+    <div class="bg-white p-5 rounded-2xl shadow-inner">
+      <p class="text-[#8B5E34] text-xs mb-2 font-bold uppercase tracking-wider">Інгредієнти:</p>
+      <p id="modal-content" class="text-[#5C4332] leading-relaxed text-sm"></p>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  import { addToCart } from './CartStore.js';
+  const modal = document.getElementById('ingredients-modal') as HTMLDialogElement;
+  const title = document.getElementById('modal-title');
+  const content = document.getElementById('modal-content');
+  const closeBtn = document.getElementById('modal-close');
+  const openBtns = document.querySelectorAll('.js-open-ingredients');
+
+  openBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      title.textContent = btn.getAttribute('data-name');
+      content.textContent = btn.getAttribute('data-ingredients');
+      modal.showModal();
+    });
+  });
+
+  closeBtn.addEventListener('click', () => modal.close());
+
+  document.querySelectorAll('.js-add-to-cart').forEach(button => {
+    button.addEventListener('click', () => addToCart(button.getAttribute('data-name')));
+  });
+</script>

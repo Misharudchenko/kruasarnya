@@ -1,11 +1,18 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Header from '../components/Header.jsx';
+import Menu from '../components/Menu.astro';
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Круасарня | Свіжа випічка">
+  <Header client:load />
+  
+  <main>
+    <div style="text-align: center; padding: 40px 20px;">
+      <h1 style="color: #5C4332; font-size: 3rem; margin-bottom: 10px;">Круасарня</h1>
+      <p style="color: #8A7360; font-size: 1.2rem;">Магія французької випічки у Славутичі</p>
+    </div>
+    
+    <Menu />
+  </main>
 </Layout>
