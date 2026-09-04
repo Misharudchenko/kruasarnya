@@ -6,13 +6,26 @@ import Menu from '../components/Menu.astro';
 
 <Layout title="Круасарня | Свіжа випічка">
   <Header client:load />
-  
-  <main>
-    <div style="text-align: center; padding: 40px 20px;">
-      <h1 style="color: #5C4332; font-size: 3rem; margin-bottom: 10px;">Круасарня</h1>
-      <p style="color: #8A7360; font-size: 1.2rem;">Магія французької випічки у Славутичі</p>
+
+  <main class="pt-28">
+    <!-- Підключаємо красивий шрифт з Google Fonts -->
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap');
+      
+      .fancy-title {
+        font-family: 'Caveat', cursive;
+        font-size: 5rem; /* Зробили трохи більшим для краси */
+        color: #5C4332;
+        margin-bottom: 0px;
+        line-height: 1.2;
+      }
+    </style>
+
+    <div style="text-align: center; padding: 20px 20px 40px;">
+      <h1 class="fancy-title">Круасарня</h1>
+      <p style="color: #8A7360; font-size: 1.2rem; font-weight: 500;">Магія французької випічки у Славутичі</p>
     </div>
-    
+
     <Menu />
   </main>
 </Layout>
